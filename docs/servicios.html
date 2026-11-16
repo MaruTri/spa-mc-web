@@ -1241,6 +1241,54 @@ ul {
   opacity: 1;
 }
 
+.treatment-list li.is-new a::before {
+  content: "Nuevo";
+  order: 1;
+  margin-right: auto;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+.treatment-list li.is-new a::after {
+  order: 2;
+}
+
+.treatment-spotlight {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-alt);
+}
+
+.treatment-spotlight h4 {
+  display: inline-block;
+  margin: 0 0 6px 8px;
+  font-size: 1.05rem;
+}
+
+.treatment-spotlight p {
+  margin: 0;
+  font-size: .9rem;
+  color: var(--color-ink-soft);
+}
+
+.badge-new {
+  display: inline-block;
+  vertical-align: 2px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: .68rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
 .category-note {
   margin: 14px 0 0;
   font-size: .88rem;
@@ -1840,9 +1888,9 @@ ul {
               <li>Thermo Escul (adelgazante)</li>
               <li>Dermajet (ultrasonidos)</li>
               <li>Radiofrecuencia corporal</li>
+              <li class="is-new">Andulación</li>
               <li>Cavitación</li>
               <li>Mesoterapia corporal</li>
-              <li>Presoterapia</li>
               <li>Plataforma vibratoria</li>
               <li>Maderoterapia corporal</li>
             </ul>
@@ -1853,6 +1901,11 @@ ul {
               <li>Envoltura drenante</li>
               <li>Envoltura antiestrías</li>
             </ul>
+            <div class="treatment-spotlight">
+              <span class="badge-new">Nuevo</span>
+              <h4>Andulación</h4>
+              <p>Te tumbas en una camilla especial que combina vibraciones suaves por todo el cuerpo con calor por infrarrojos. Una sesión pensada para relajar la musculatura, soltar tensiones y disfrutar de una sensación de ligereza y bienestar.</p>
+            </div>
           </div>
         </article>
 
