@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Spa Infantil y Cumpleaños para Niñas en La Puebla de Cazalla | Spa MC</title>
-<meta name="description" content="Princesa por un día: spa infantil para niñas de 5 a 12 años en La Puebla de Cazalla. Jacuzzi, masajes, maquillaje, peinado y vestido de princesa. Ideal para cumpleaños." />
+<title>Spa Infantil y Cumpleaños para Niños y Niñas en La Puebla de Cazalla | Spa MC</title>
+<meta name="description" content="Princesa o Príncipe por un día: spa infantil de 5 a 12 años en La Puebla de Cazalla. Jacuzzi, túnel de chorros, discoteca, masajes, maquillaje y disfraz. Ideal para cumpleaños." />
 <meta name="robots" content="index, follow" />
 <meta name="author" content="Spa MC" />
 <link rel="canonical" href="https://marutri.github.io/spa-mc-web/spa-infantil.html" />
 <link rel="icon" href="assets/logo.png" type="image/png" />
 
-<meta property="og:title" content="Spa Infantil Princesa por un día | Spa MC" />
-<meta property="og:description" content="Una experiencia de spa para niñas de 5 a 12 años. El plan perfecto para su cumpleaños en La Puebla de Cazalla." />
+<meta property="og:title" content="Spa Infantil: Princesa o Príncipe por un día | Spa MC" />
+<meta property="og:description" content="Una experiencia de spa para peques de 5 a 12 años. El plan perfecto para su cumpleaños en La Puebla de Cazalla." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://marutri.github.io/spa-mc-web/spa-infantil.html" />
 <meta property="og:image" content="assets/hero-poster.jpg" />
@@ -19,8 +19,8 @@
 <meta property="og:site_name" content="Spa MC" />
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Spa Infantil Princesa por un día | Spa MC" />
-<meta name="twitter:description" content="Spa para niñas de 5 a 12 años: jacuzzi, masajes, maquillaje, peinado y vestido de princesa." />
+<meta name="twitter:title" content="Spa Infantil: Princesa o Príncipe por un día | Spa MC" />
+<meta name="twitter:description" content="Spa para peques de 5 a 12 años: jacuzzi, túnel de chorros, discoteca, masajes, maquillaje y disfraz." />
 <meta name="twitter:image" content="assets/hero-poster.jpg" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1400,7 +1400,7 @@ ul {
 
 .kids-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 22px;
 }
 
@@ -1548,6 +1548,25 @@ ul {
 @media (max-width: 480px) {
   .kids-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
   .kids-item { padding: 22px 14px; }
+}
+
+.kids-pack {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 28px;
+  align-items: center;
+  padding: 36px 40px;
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+  border: 2px dashed var(--kids-blush);
+}
+
+.kids-pack h2 { margin-bottom: .3em; }
+.kids-pack p { margin: 0; color: var(--color-ink-soft); }
+.kids-pack-section { padding-top: 0; }
+
+@media (max-width: 768px) {
+  .kids-pack { grid-template-columns: 1fr; text-align: center; padding: 30px 22px; }
 }
 
 /* Aviso de spa infantil en otras páginas */
@@ -1768,10 +1787,10 @@ ul {
       <p class="breadcrumb"><a href="index.html">Inicio</a> / Spa infantil</p>
       <svg class="kids-crown" viewBox="0 0 64 44" aria-hidden="true"><path d="M4 14l14 12L32 4l14 22 14-12-6 26H10z" fill="currentColor"/><circle cx="4" cy="12" r="4" fill="currentColor"/><circle cx="32" cy="4" r="4" fill="currentColor"/><circle cx="60" cy="12" r="4" fill="currentColor"/></svg>
       <span class="kids-eyebrow">Spa infantil · de 5 a 12 años</span>
-      <h1><span class="kids-script">Princesa</span> por un día</h1>
-      <p>Una experiencia de spa pensada solo para ellas: burbujas, mimos, maquillaje y vestido de princesa. El plan perfecto para su cumpleaños o para un día muy especial con sus amigas.</p>
+      <h1><span class="kids-script">Princesa</span> o <span class="kids-script">Príncipe</span> por un día</h1>
+      <p>Una experiencia de spa pensada para los más peques: burbujas, chorros, música, mimos y disfraz de princesa o príncipe. El plan perfecto para su cumpleaños o para un día muy especial con sus amigos.</p>
       <div class="hero-actions">
-        <a class="btn kids-btn" href="https://wa.me/34667084509?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20el%20spa%20infantil%20Princesa%20por%20un%20d%C3%ADa" target="_blank" rel="noopener noreferrer">Pedir información por WhatsApp</a>
+        <a class="btn kids-btn" href="https://wa.me/34667084509?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20el%20spa%20infantil%20Princesa%20o%20Pr%C3%ADncipe%20por%20un%20d%C3%ADa" target="_blank" rel="noopener noreferrer">Pedir información por WhatsApp</a>
         <a class="btn kids-btn--outline" href="#incluye">Ver qué incluye</a>
       </div>
     </div>
@@ -1781,8 +1800,8 @@ ul {
     <div class="container">
       <div class="section-head">
         <span class="kids-eyebrow">Qué incluye</span>
-        <h2>Todo lo que vivirá en su día de princesa</h2>
-        <p>Una experiencia de spa completa y adaptada a su edad, para que se sienta la protagonista de principio a fin.</p>
+        <h2>Todo lo que vivirá en su gran día</h2>
+        <p>Una experiencia de spa completa y adaptada a su edad, para que se sienta protagonista de principio a fin.</p>
       </div>
 
       <div class="kids-grid">
@@ -1799,7 +1818,7 @@ ul {
         <div class="kids-item" data-reveal>
           <div class="kids-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8.3 3.3 5 6.6 5c2 0 3.6 1.1 4.4 2.6h2C13.8 6.1 15.4 5 17.4 5 20.7 5 23 8.3 21.5 11.8 19.5 16.4 12 21 12 21z"/></svg></div>
           <h3>Masaje relajante</h3>
-          <p>Un momento de calma y mimos, como las mayores.</p>
+          <p>Un momento de calma y mimos, como los mayores.</p>
         </div>
         <div class="kids-item" data-reveal>
           <div class="kids-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l6 6-9 9H5v-6z"/><path d="M12 6l6 6"/></svg></div>
@@ -1809,7 +1828,7 @@ ul {
         <div class="kids-item" data-reveal>
           <div class="kids-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z"/></svg></div>
           <h3>Peinado</h3>
-          <p>Un peinado de princesa para lucir todo el día.</p>
+          <p>Un peinado de fiesta para lucir todo el día.</p>
         </div>
         <div class="kids-item" data-reveal>
           <div class="kids-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M8 8h8l1 13H7z"/></svg></div>
@@ -1818,8 +1837,18 @@ ul {
         </div>
         <div class="kids-item" data-reveal>
           <div class="kids-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l4.5 4L12 4l4.5 8L21 8l-2 11H5z"/></svg></div>
-          <h3>Vestuario de princesa</h3>
-          <p>Vestido y complementos para sentirse de cuento.</p>
+          <h3>Disfraz de princesa o príncipe</h3>
+          <p>Traje y complementos para sentirse de cuento.</p>
+        </div>
+        <div class="kids-item" data-reveal>
+          <div class="kids-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V11a9 9 0 0 1 18 0v9"/><path d="M7 20v-8a5 5 0 0 1 10 0v8"/><path d="M10 7l-1-3M14 7l1-3M12 6V2"/></svg></div>
+          <h3>Túnel de chorros</h3>
+          <p>Agua por todas partes para reír sin parar.</p>
+        </div>
+        <div class="kids-item" data-reveal>
+          <div class="kids-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+          <h3>Discoteca</h3>
+          <p>Luces y música para bailar con sus amigos.</p>
         </div>
         <div class="kids-item" data-reveal>
           <div class="kids-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10l-1.5 14h-7z"/><path d="M13 7l2-5"/><path d="M7.5 12h9"/></svg></div>
@@ -1830,16 +1859,29 @@ ul {
     </div>
   </section>
 
+  <section class="section kids-pack-section">
+    <div class="container">
+      <div class="kids-pack" data-reveal>
+        <div>
+          <span class="kids-eyebrow">Otra opción · de 5 a 12 años</span>
+          <h2>Mini facial + peinado</h2>
+          <p>Un plan más corto para un rato de mimos: masaje con crema, mascarilla facial y peinado. Ideal para una tarde especial o para combinar con la fiesta.</p>
+        </div>
+        <a class="btn kids-btn" href="https://wa.me/34667084509?text=Hola%2C%20me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20el%20pack%20infantil%20mini%20facial%20%2B%20peinado" target="_blank" rel="noopener noreferrer">Pedir información</a>
+      </div>
+    </div>
+  </section>
+
   <section class="section kids-party">
     <div class="container">
       <div class="kids-party-grid">
         <div data-reveal>
           <span class="kids-eyebrow">Cumpleaños y fiestas especiales</span>
-          <h2>Celebra su cumpleaños en el spa con sus amigas</h2>
-          <p>Convierte su cumpleaños, una celebración de fin de curso o cualquier día especial en una fiesta que no olvidarán. Ellas disfrutan de su día de princesa juntas y tú te olvidas de organizarlo todo.</p>
+          <h2>Celebra su cumpleaños en el spa con sus amigos</h2>
+          <p>Convierte su cumpleaños, una celebración de fin de curso o cualquier día especial en una fiesta que no olvidarán. Ellos disfrutan de su gran día juntos y tú te olvidas de organizarlo todo.</p>
           <ul class="kids-checks">
-            <li>Para niñas de 5 a 12 años</li>
-            <li>Ideal para grupos de amigas</li>
+            <li>Para niños y niñas de 5 a 12 años</li>
+            <li>Ideal para grupos de amigos</li>
             <li>Te damos precio y disponibilidad al momento por WhatsApp</li>
           </ul>
         </div>
@@ -1848,7 +1890,7 @@ ul {
             <span>1</span>
             <div>
               <h3>Escríbenos</h3>
-              <p>Cuéntanos por WhatsApp la fecha que te interesa y cuántas niñas vendrán.</p>
+              <p>Cuéntanos por WhatsApp la fecha que te interesa y cuántos peques vendrán.</p>
             </div>
           </div>
           <div class="kids-step">
@@ -1862,7 +1904,7 @@ ul {
             <span>3</span>
             <div>
               <h3>¡A disfrutar!</h3>
-              <p>Ellas llegan y nosotras nos encargamos de que vivan un día de princesa.</p>
+              <p>Llegan y nosotras nos encargamos de que vivan un día de cuento.</p>
             </div>
           </div>
         </div>
@@ -1874,9 +1916,9 @@ ul {
     <div class="container">
       <div class="kids-cta" data-reveal>
         <svg class="kids-crown kids-crown--small" viewBox="0 0 64 44" aria-hidden="true"><path d="M4 14l14 12L32 4l14 22 14-12-6 26H10z" fill="currentColor"/><circle cx="4" cy="12" r="4" fill="currentColor"/><circle cx="32" cy="4" r="4" fill="currentColor"/><circle cx="60" cy="12" r="4" fill="currentColor"/></svg>
-        <h2>¿Preparamos su día de princesa?</h2>
+        <h2>¿Preparamos su gran día?</h2>
         <p>Escríbenos y te contamos precio, fechas disponibles y todo lo que necesites saber.</p>
-        <a class="btn kids-btn" href="https://wa.me/34667084509?text=Hola%2C%20quiero%20organizar%20una%20fiesta%20de%20spa%20infantil%20(Princesa%20por%20un%20d%C3%ADa)" target="_blank" rel="noopener noreferrer">Organizar su fiesta por WhatsApp</a>
+        <a class="btn kids-btn" href="https://wa.me/34667084509?text=Hola%2C%20quiero%20organizar%20una%20fiesta%20de%20spa%20infantil%20(Princesa%20o%20Pr%C3%ADncipe%20por%20un%20d%C3%ADa)" target="_blank" rel="noopener noreferrer">Organizar su fiesta por WhatsApp</a>
       </div>
     </div>
   </section>
